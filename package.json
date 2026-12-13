@@ -1,0 +1,73 @@
+{
+  "name": "@neabyte/kevent",
+  "description": "Unified keyboard parser that turns raw input events into clean key strings, supporting modifiers, chords, and function keys.",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "dist/index.cjs",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "require": "./dist/index.cjs",
+      "import": "./dist/index.mjs",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "unbuild --minify",
+    "clean": "rm -rf dist",
+    "prepublishOnly": "rm -rf dist && npm run build"
+  },
+  "keywords": [
+    "browser",
+    "chord",
+    "chord-keys",
+    "escape-sequences",
+    "function-keys",
+    "hotkey",
+    "hotkeys",
+    "input-parser",
+    "key-parser",
+    "key-strings",
+    "keybinding",
+    "keybindings",
+    "keyboard",
+    "keyboard-events",
+    "keyboard-input",
+    "keyboard-parser",
+    "modifier-keys",
+    "normalized-keys",
+    "shortcut",
+    "terminal"
+  ],
+  "dependencies": {},
+  "devDependencies": {
+    "@typescript/typescript6": "^6.0.2",
+    "unbuild": "^3.6.1"
+  },
+  "author": {
+    "name": "NeaByteLab",
+    "email": "me@neabyte.com",
+    "url": "https://github.com/NeaByteLab"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/NeaByteLab/Kevent.git"
+  },
+  "bugs": {
+    "url": "https://github.com/NeaByteLab/Kevent/issues"
+  },
+  "homepage": "https://github.com/NeaByteLab/Kevent#readme",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "files": [
+    "dist/**/*",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}
